@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>AR Filter Studio</title>
+  </head>
+  <body class="text-white select-none">
+    <div id="ar-container" class="relative w-screen h-[100dvh] overflow-hidden"></div>
+    <div id="ui-root"></div>
+
+    <div id="start-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-zinc-950/90 backdrop-blur-sm gap-5 px-6 text-center">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">AR Filter Studio</h1>
+      <button
+        id="start-btn"
+        class="px-7 py-3.5 rounded-full bg-indigo-600 hover:bg-indigo-500 active:scale-95 transition font-semibold cursor-pointer shadow-lg"
+      >
+        Start Camera
+      </button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
